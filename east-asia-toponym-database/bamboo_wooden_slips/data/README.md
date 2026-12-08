@@ -122,10 +122,10 @@
 | 敦煌周辺その他木簡 | 敦煌中部都尉管轄烽燧の周辺地名 | [17-『敦煌周辺その他木簡』_敦煌中部都尉管轄烽燧の周辺地名.md](docs/17-『敦煌周辺その他木簡』_敦煌中部都尉管轄烽燧の周辺地名.md) | 3 | [jomon2_bnum72.html](https://bandonokumo.net/east-asia-toponym-database/bamboo_wooden_slips/jomon2_bnum72.html) |
 | 敦煌周辺その他木簡 | 廣至県治／宜禾都尉府の周辺地名 | [18-『敦煌周辺その他木簡』_廣至県治／宜禾都尉府の周辺地名.md](docs/18-『敦煌周辺その他木簡』_廣至県治／宜禾都尉府の周辺地名.md) | 1 | [jomon2_bnum72.html](https://bandonokumo.net/east-asia-toponym-database/bamboo_wooden_slips/jomon2_bnum72.html) |
 | 樓蘭・尼雅出土魏晋木簡 | 樓蘭・尼雅出土魏晋木簡 | [19-『樓蘭・尼雅出土魏晋木簡』_樓蘭・尼雅出土魏晋木簡.md](docs/19-『樓蘭・尼雅出土魏晋木簡』_樓蘭・尼雅出土魏晋木簡.md) | 30 | [jomon2_bnum72.html](https://bandonokumo.net/east-asia-toponym-database/bamboo_wooden_slips/jomon2_bnum72.html) |
-| 蛮書 | 蛮書 | [20-『蛮書』_蛮書.md](docs/20-『蛮書』_蛮書.md) | 66 | [jomon2_bnum74.html](https://bandonokumo.net/east-asia-toponym-database/bamboo_wooden_slips/jomon2_bnum74.html) |
+| 蛮書 | 蛮書 | [20-『蛮書』_蛮書.md](docs/20-『蛮書』_蛮書.md) | 65 | [jomon2_bnum74.html](https://bandonokumo.net/east-asia-toponym-database/bamboo_wooden_slips/jomon2_bnum74.html) |
 | 新唐書 | 新唐書 | [21-『新唐書』_新唐書.md](docs/21-『新唐書』_新唐書.md) | 63 | [jomon2_bnum75.html](https://bandonokumo.net/east-asia-toponym-database/bamboo_wooden_slips/jomon2_bnum75.html) |
 
-全件CSV: [bamboo-wooden-slips-ainu.csv](bamboo-wooden-slips-ainu.csv)　／　合計 **371** 件。
+全件CSV: [bamboo-wooden-slips-ainu.csv](bamboo-wooden-slips-ainu.csv)　／　合計 **370** 件。
 
 序と方法の本文は、[第五百五十三回](https://bandonokumo.net/east-asia-toponym-database/bamboo_wooden_slips/jomon2_bnum71.html) に記しています。現在の抽出は『居延漢簡』『懸泉漢簡』『里耶秦簡』『包山楚簡』『敦煌周辺その他木簡』『樓蘭・尼雅出土魏晋木簡』『蛮書』『新唐書』です。
 
